@@ -9,7 +9,8 @@ Accepts text or voice input, routes queries through an orchestrator to specialis
 ## Quick Start
 
 ```bash
-cd snackstack
+git clone https://github.com/new-programs-ik/snackstack-ai-assistant.git
+cd snackstack-ai-assistant
 
 # 1. Set your OpenRouter API key (pick one)
 cp .env.example .env               # then paste your key in .env
@@ -60,15 +61,14 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 ### Option A: uv ⚡ (recommended)
 
 ```bash
-cd snackstack
-uv sync                        # creates .venv, resolves deps, installs the package
-uv sync --extra voice          # required for voice mode (mic recording + audio playback)
+cd snackstack-ai-assistant
+uv sync                        # creates .venv and installs everything, including voice packages
 ```
 
 ### Option B: pip
 
 ```bash
-cd snackstack
+cd snackstack-ai-assistant
 python -m venv .venv
 source .venv/bin/activate      # macOS / Linux
 # .venv\Scripts\activate       # Windows (PowerShell)
